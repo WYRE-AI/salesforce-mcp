@@ -6,6 +6,7 @@ This file is maintained by hand. Format follows [Keep a Changelog](https://keepa
 
 ### Security
 
+- Clear open Dependabot alerts: bump `@modelcontextprotocol/sdk`, `jsforce`, `zod` and dev tooling, and add npm `overrides` pinning patched transitive versions (`cross-spawn`, `@hono/node-server`, `handlebars`, `js-yaml`, `esbuild`, and the npm copy pulled in by semantic-release). The runtime image now runs `apk upgrade` and drops the unused npm CLI to clear Trivy image findings.
 - Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 
 ### Added
