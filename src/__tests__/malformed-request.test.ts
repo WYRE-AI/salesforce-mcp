@@ -1,8 +1,7 @@
 /**
  * Robustness probe for the Node HTTP transport: a request whose Host header or
- * request target cannot be parsed must never throw out of the request listener
- * (which would take the whole process down before auth). Unparseable targets
- * answer 400 and the server keeps serving. Raw sockets are used because fetch()
+ * request target cannot be parsed must not produce a 500 response. Unparseable
+ * targets answer 400 and the server keeps serving. Raw sockets are used because fetch()
  * refuses to send these requests. Regression test for WYREAI-741 (reference
  * fix: halopsa-mcp#113).
  */
