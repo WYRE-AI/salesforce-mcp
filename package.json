@@ -36,10 +36,10 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.5",
-    "@semantic-release/changelog": "^7.0.0"
+    "@semantic-release/changelog": "^8.0.0"
   },
   "engines": {
     "node": ">=22"
